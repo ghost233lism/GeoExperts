@@ -1,0 +1,18 @@
+# Relevant pins from the supplied remote training environment.
+# This is a compatibility lock, not a request to reinstall CUDA/PyTorch wheels.
+accelerate==1.13.0
+causal_conv1d==1.6.1
+datasets==3.6.0
+deepspeed==0.18.8
+flash_attn==2.8.3
+flash-linear-attention==0.4.2
+ms_swift==4.4.2
+peft==0.18.1
+PyYAML==6.0.3
+qwen-vl-utils==0.0.14
+swanlab==0.9.2
+tensorboard==2.20.0
+torch==2.10.0
+transformers==5.12.1
+trl==0.29.1
+vllm==0.19.1

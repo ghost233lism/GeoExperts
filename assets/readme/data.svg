@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="135" height="34" viewBox="0 0 135 34" role="img" aria-label="GeoMosaic">
+  <rect width="135" height="34" rx="7" fill="#88462e"/>
+  <g transform="translate(12 6) scale(.9)" fill="none" stroke="white" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 4 16 4 16 0V5M4 12c0 4 16 4 16 0"/></g>
+  <text x="81.0" y="22.2" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" text-anchor="middle" font-size="13.5" fill="#fff">GeoMosaic</text>
+</svg>

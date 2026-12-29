@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="34" viewBox="0 0 144 34" role="img" aria-label="Project Page">
+  <rect width="144" height="34" rx="7" fill="#17595d"/>
+  <g transform="translate(12 6) scale(.9)" fill="none" stroke="white" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4.1" ry="9"/><path d="M3 12h18"/></g>
+  <text x="85.5" y="22.2" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" text-anchor="middle" font-size="13.5" fill="#fff">Project Page</text>
+</svg>
