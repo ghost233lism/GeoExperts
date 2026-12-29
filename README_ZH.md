@@ -12,6 +12,7 @@
 <a href="https://ghost233lism.github.io/GeoExperts-page/"><img src="assets/readme/page.svg" alt="项目主页"></a>
 <a href="https://huggingface.co/ghost233lism/GeoExperts"><img src="assets/readme/weights.svg" alt="GeoExperts 模型"></a>
 <a href="https://huggingface.co/datasets/ghost233lism/GeoMosaic"><img src="assets/readme/data.svg" alt="GeoMosaic 数据集与评测集"></a>
+<a href="https://github.com/NK-JittorCV/nk-agent/blob/main/GeoExperts/README_ZH.md"><img src="assets/readme/jittor.svg" alt="GeoExperts 的 Jittor 2 实现"></a>
 
 </div>
 

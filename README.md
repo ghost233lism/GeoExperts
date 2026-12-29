@@ -12,6 +12,7 @@ School of Computer Science, Nankai University · <sup>*</sup> Corresponding auth
 <a href="https://ghost233lism.github.io/GeoExperts-page/"><img src="assets/readme/page.svg" alt="Project page"></a>
 <a href="https://huggingface.co/ghost233lism/GeoExperts"><img src="assets/readme/weights.svg" alt="GeoExperts models"></a>
 <a href="https://huggingface.co/datasets/ghost233lism/GeoMosaic"><img src="assets/readme/data.svg" alt="GeoMosaic dataset and benchmarks"></a>
+<a href="https://github.com/NK-JittorCV/nk-agent/tree/main/GeoExperts"><img src="assets/readme/jittor.svg" alt="GeoExperts for Jittor 2"></a>
 
 </div>
 
