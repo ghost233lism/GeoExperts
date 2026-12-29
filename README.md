@@ -8,6 +8,7 @@ School of Computer Science, Nankai University · <sup>*</sup> Corresponding auth
 
 **ICLR 2027** · **English** | [简体中文](README_ZH.md)
 
+<a href="https://arxiv.org/abs/2612.41775"><img src="assets/readme/arxiv.svg" alt="Paper (arXiv:2612.41775)"></a>
 <a href="https://ghost233lism.github.io/GeoExperts-page/"><img src="assets/readme/page.svg" alt="Project page"></a>
 <a href="https://huggingface.co/ghost233lism/GeoExperts"><img src="assets/readme/weights.svg" alt="GeoExperts models"></a>
 <a href="https://huggingface.co/datasets/ghost233lism/GeoMosaic"><img src="assets/readme/data.svg" alt="GeoMosaic dataset and benchmarks"></a>
@@ -365,11 +366,14 @@ For reproducibility, record the model and dataset revisions, selected checkpoint
 ## Citation
 
 ```bibtex
-@inproceedings{jin2027geoexperts,
-  title = {{GeoExperts}: Scaling Global Geocoding with Region-Aware {LoRA} Experts},
-  author = {Jin, Modi and Ge, Chenyu and Sun, Boyuan and Cheng, Ming-Ming and Hou, Qibin},
-  booktitle = {International Conference on Learning Representations},
-  year = {2027}
+@misc{jin2026geoexpertsscalingglobalgeocoding,
+  title = {GeoExperts: Scaling Global Geocoding with Region-Aware LoRA Experts},
+  author = {Modi Jin and Chenyu Ge and Boyuan Sun and Ming-Ming Cheng and Qibin Hou},
+  year = {2026},
+  eprint = {2612.41775},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.AI},
+  url = {https://arxiv.org/abs/2612.41775},
 }
 ```
 
