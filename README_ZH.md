@@ -366,14 +366,12 @@ ln -s "$(realpath runs/su-grpo/VERSION/checkpoint-STEP)" artifacts/trained/GeoEx
 ## 引用
 
 ```bibtex
-@misc{jin2026geoexpertsscalingglobalgeocoding,
-  title = {GeoExperts: Scaling Global Geocoding with Region-Aware LoRA Experts},
+@inproceedings{jin2027geoexperts,
+  title = {{GeoExperts}: Scaling Global Geocoding with Region-Aware {LoRA} Experts},
   author = {Modi Jin and Chenyu Ge and Boyuan Sun and Ming-Ming Cheng and Qibin Hou},
-  year = {2026},
-  eprint = {2612.41775},
-  archivePrefix = {arXiv},
-  primaryClass = {cs.AI},
-  url = {https://arxiv.org/abs/2612.41775},
+  booktitle = {The Fifteenth International Conference on Learning Representations},
+  year = {2027},
+  url = {https://openreview.net/forum?id=IJiSFv0Tly},
 }
 ```
 
